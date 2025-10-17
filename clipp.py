@@ -5,7 +5,7 @@ from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from tqdm import tqdm
 
-from core import run  # or your 'run' alias
+from fr_distance import run  # or your 'run' alias
 
 def compute_one(fid: str,
                 in_path: str,
